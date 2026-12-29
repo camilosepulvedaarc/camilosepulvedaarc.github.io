@@ -70,7 +70,7 @@ h1,h2{font-weight:300;letter-spacing:.09em;line-height:1.1}h1{font-size:54px}h2{
 @media(max-width:759px){
 .zl{display:grid}.zb{width:46px;height:46px;font-size:20px}
 p{font-size:19px;line-height:1.42}h2{font-size:42px}h3{font-size:20px}.meta{font-size:18px}.cap{font-size:13px;letter-spacing:.14em}.foot{font-size:14px}
-.txt{margin-top:26px;max-width:none}.role{font-size:18px;grid-template-columns:112px 1fr;margin-bottom:18px}.role .cap{padding-top:6px}.nums b{font-size:40px}.nums b small{font-size:17px}.nums span{font-size:16px;line-height:1.25}
+.txt{margin-top:26px;max-width:none}.txt p{font-size:18px;line-height:1.36}.role{font-size:18px;grid-template-columns:112px 1fr;margin-bottom:18px}.role .cap{padding-top:6px}.nums b{font-size:40px}.nums b small{font-size:17px}.nums span{font-size:16px;line-height:1.25}
 .over p,.scale,.north{font-size:16px}.over p{max-width:250px}.h{font-size:28px}
 .mv{padding:9px 0}.mv p,.push p{max-width:none;font-size:18px;line-height:1.35}.zc{top:236px}.cross{top:0}
 .steps{gap:44px;margin-top:34px}.st{grid-template-columns:226px 1fr}.st b{font-size:26px;margin-bottom:4px}.st p{font-size:17px;line-height:1.32}.frt{top:304px;width:246px}.frt h2{font-size:34px}.frt p{font-size:17px;line-height:1.3}
