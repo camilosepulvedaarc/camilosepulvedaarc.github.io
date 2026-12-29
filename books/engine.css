@@ -1,0 +1,58 @@
+/* =========================================================
+   BOOK ENGINE STYLE: only how pages turn and the arrows/zoom.
+   Shared by every book. Each book's look lives in its own theme.css.
+   ========================================================= */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:hidden;max-width:100%}
+body{min-height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;user-select:none;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%}
+/* Page size comes from the book: <div class="book" id="book" data-page="540x760"> (width x height). Any shape works: portrait, landscape, square. */
+:root{--pw:540px;--ph:760px}
+html.embedded,html.embedded body{background:transparent}
+html.embedded .topbar{display:none}
+/* stage + flip engine */
+.view{position:relative;width:0;height:0;overflow:hidden;max-width:100vw}
+.view.ready{overflow:visible}
+.view.mob{overflow:hidden}
+.scaler{position:absolute;left:0;top:0;transform-origin:0 0}
+.book{position:relative;width:calc(2 * var(--pw));height:var(--ph);perspective:2800px;transition:transform .9s cubic-bezier(.45,.05,.25,1)}
+.base{position:absolute;top:0;width:var(--pw);height:var(--ph);background:var(--paper,#fff);opacity:0;transition:opacity .4s}
+.base.r{left:var(--pw);box-shadow:1px 1px 0 #DCD7CA,2px 2px 0 #fff,3px 3px 0 #DCD7CA,4px 4px 0 #fff,0 30px 50px -12px rgba(0,0,0,.32)}
+.base.l{left:0;box-shadow:-1px 1px 0 #DCD7CA,-2px 2px 0 #fff,-3px 3px 0 #DCD7CA,-4px 4px 0 #fff,0 30px 50px -12px rgba(0,0,0,.32)}
+.base.on{opacity:1}
+.leaf{position:absolute;left:var(--pw);top:0;width:var(--pw);height:var(--ph);transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.45,.05,.25,1)}
+.leaf.flipped{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:var(--paper,#fff)}
+.face.back{transform:rotateY(180deg)}
+/* the side that faces away is hidden completely: backface-visibility alone is not enough on iPhones (2026-12-28) */
+.leaf.bk>.face.front,.leaf:not(.bk)>.face.back{opacity:0;visibility:hidden}
+.face.front::after,.face.back::after{content:"";position:absolute;top:0;bottom:0;width:40px;pointer-events:none;z-index:8}
+.face.front::after{left:0;background:linear-gradient(90deg,rgba(0,0,0,.12),rgba(0,0,0,.02) 40%,transparent)}
+.face.back::after{right:0;background:linear-gradient(270deg,rgba(0,0,0,.12),rgba(0,0,0,.02) 40%,transparent)}
+.face.nogut::after{display:none}
+.leaf .face::before{content:"";position:absolute;inset:0;z-index:9;pointer-events:none;opacity:0;transition:opacity .5s;background:linear-gradient(90deg,rgba(0,0,0,.16),transparent 70%)}
+.leaf.turning .face::before{opacity:1}
+
+.face.nogut::after{display:none}
+/* controls */
+.ctrl{display:flex;align-items:center;gap:18px;z-index:10}
+.ctrl button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(47,45,42,.3);background:rgba(234,231,220,.85);color:var(--ink);font-size:16px;cursor:pointer}
+.ctrl button:hover{background:#fff}
+.ctrl button:disabled{opacity:.3;cursor:default}
+.ctrl .lbl2{min-width:170px;text-align:center}
+.ctrl .lbl2 b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:18px;color:var(--ink);letter-spacing:0;text-transform:none}
+.hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;transition:opacity .5s}
+.hint.off{opacity:0}
+.topbar{position:fixed;top:18px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:center}
+.topbar .nm{font-family:'Instrument Serif',Georgia,serif;font-size:20px;color:var(--ink);text-decoration:none}
+#lb{position:fixed;inset:0;background:rgba(214,210,200,.97);display:none;z-index:50;align-items:center;justify-content:center;padding:28px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;width:auto;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+#lb .x{position:absolute;top:18px;right:24px}
+@media (prefers-reduced-motion:reduce){.leaf,.book{transition-duration:.01s}}
+
+/* Phone zoom: the drawing opens large and you drag to look around; tap to close */
+#lb.pan{overflow:auto;-webkit-overflow-scrolling:touch;align-items:flex-start;justify-content:flex-start;padding:0}
+#lb.pan img{max-width:none;max-height:none;height:auto;flex:none;margin:auto}
+#lb.pan .x{position:fixed;background:rgba(253,253,251,.95);padding:6px 10px;z-index:2}

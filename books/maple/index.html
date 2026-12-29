@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple House · Camilo Sepúlveda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Page turning, shared by all books (one folder up) -->
+<link rel="stylesheet" href="../engine.css">
+<!-- This book's own look: colors, font, layouts -->
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!--
+  BOOK: Maple House (26 pages, made by Houses/Book Kit/maple.py)
+  Each <div class="leaf"> is one sheet of paper: a "front" page and a "back" page.
+-->
+<div class="topbar"><a class="nm" href="../../index.html">← Camilo Sepúlveda</a><div class="cap">Maple House</div></div>
+
+<div class="view" id="view"><div class="scaler" id="scaler"><div class="book" id="book" data-page="540x760">
+  <div class="base l" id="baseL"></div><div class="base r" id="baseR"></div>
+
+  <!-- SHEET 1: Cover / Inside cover -->
+  <div class="leaf">
+    <div class="face front nogut" style="border-radius:0 4px 4px 0"><div class="crease"></div><div class="im full"><img src="cover.jpg" alt="Book cover: ink drawing of a narrow black tower with a red maple behind it"></div></div>
+    <div class="face back" data-title="Inside cover" style="background:var(--stone)"></div>
+  </div>
+
+  <!-- SHEET 2: The lane / Overview -->
+  <div class="leaf">
+    <div class="face front" data-title="The lane"><div class="im full"><img src="img/street.jpg" alt="The narrow house at dusk, lit from inside, between two plain gray buildings" style="object-position:49% 50%"></div><button class="zb" data-full="img/street.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Overview"><div class="pg"><h1>Maple<br>House</h1><div class="hr"></div><div class="meta"><span>Tokyo, imagined lot</span><span>2026</span></div><div class="txt"><p>The lot is 13 feet wide and 46 feet deep, squeezed between two gray neighbors on a Tokyo lane. The house is under 10 feet wide, so it goes up instead of out.</p><p>Seven small levels climb half a floor at a time around one stair. A skylight sits over the stair and a maple grows up beside it, so the rooms on both sides share the light and the tree.</p></div><div class="low"><div class="role"><span class="cap">Project</span><span>Personal concept project</span><span class="cap">My role</span><span>Designer</span><span class="cap">Tools</span><span>Rhino, Blender, D5 Render</span></div><div class="nums"><div><b>9<small>FT</small> 10<small>IN</small></b><span>wide, outside to outside</span></div><div><b>900<small>SF</small></b><span>about, on seven levels</span></div><div><b>4<small>FT</small> 3<small>IN</small></b><span>from one level to the next</span></div></div></div><div class="foot"><span>03</span><span>Maple House</span></div></div></div>
+  </div>
+
+  <!-- SHEET 3: The garden / How it changed -->
+  <div class="leaf">
+    <div class="face front" data-title="The garden"><div class="im full"><img src="img/garden.jpg" alt="The back of the house over a small walled garden with two maples" style="object-position:52% 50%"></div><button class="zb" data-full="img/garden.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="How it changed"><div class="pg"><h2>How it changed</h2><div class="hr"></div><div class="six"><div><img src="img/step-1.jpg" alt="Step 1: A gap in the lane"><h3><b>1</b>A gap in the lane</h3><p>A narrow lot between two gray neighbors.</p></div><div><img src="img/step-2.jpg" alt="Step 2: One narrow tower"><h3><b>2</b>One narrow tower</h3><p>The house goes up instead of out.</p></div><div><img src="img/step-3.jpg" alt="Step 3: Split in the middle"><h3><b>3</b>Split in the middle</h3><p>A gap opens between a street half and a garden half.</p></div><div><img src="img/step-4.jpg" alt="Step 4: Half a floor apart"><h3><b>4</b>Half a floor apart</h3><p>The back rooms sit half a floor higher, so every flight is short.</p></div><div><img src="img/step-5.jpg" alt="Step 5: Light down the middle"><h3><b>5</b>Light down the middle</h3><p>The stair, a skylight and a maple share the gap.</p></div><div><img src="img/step-6.jpg" alt="Step 6: Maple House"><h3><b>6</b>Maple House</h3><p>Burnt cedar to the street, plain metal on the sides.</p></div></div><div class="foot"><span>05</span><span>Maple House</span></div></div></div>
+  </div>
+
+  <!-- SHEET 4: Living room / Isometric -->
+  <div class="leaf">
+    <div class="face front" data-title="Living room"><div class="im full"><img src="img/living.jpg" alt="The living room with a wall of books and the maple beside the stair" style="object-position:44% 50%"></div><button class="zb" data-full="img/living.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Isometric"><div class="span"><img src="img/isometric.jpg" alt="Isometric of the narrow house with one neighbor taken away"></div><div class="over"><h2 class="h">Isometric</h2><div class="hr"></div><p>From the lane, with the right neighbor taken away.</p></div><button class="zb zl" data-full="img/isometric.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 5: The garden maples / Site plan -->
+  <div class="leaf">
+    <div class="face front" data-title="The garden maples"><div class="span"><img src="img/isometric.jpg" alt=""></div><button class="zb" data-full="img/isometric.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Site plan"><div class="span"><img src="img/site.jpg" alt="Roof and site plan with a table of the seven levels"></div><button class="zb zl" data-full="img/site.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 6: Size and rooms / The lane after rain -->
+  <div class="leaf">
+    <div class="face front" data-title="Size and rooms"><div class="span"><img src="img/site.jpg" alt=""></div><button class="zb" data-full="img/site.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="The lane after rain"><div class="span"><img src="img/car.jpg" alt="The house in a wet lane at dusk, with a car coming up the lane"></div><button class="zb zl" data-full="img/car.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 7: The front door / Floor plans -->
+  <div class="leaf">
+    <div class="face front" data-title="The front door"><div class="span"><img src="img/car.jpg" alt=""></div><button class="zb" data-full="img/car.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Floor plans"><div class="span"><img src="img/plans.jpg" alt="Four floor plans, two levels in each"></div><div class="over"><h2 class="h">Floor plans</h2><div class="hr"></div><p>Street at the bottom, garden at the top. The back half sits 4 ft 3 in above the front half.</p></div><button class="zb zl" data-full="img/plans.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 8: Upper levels / Three moves -->
+  <div class="leaf">
+    <div class="face front" data-title="Upper levels"><div class="span"><img src="img/plans.jpg" alt=""></div><button class="zb" data-full="img/plans.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Three moves"><div class="cross"><img src="img/section-a.jpg" alt="Long section from the garden to the lane"></div><button class="zb zc" data-full="img/section-a.jpg" aria-label="Zoom">⤢</button><div class="pg"><div class="low moves"><h2>Three moves</h2><div class="hr"></div><div class="mv"><b>1</b><div><h3>Climb by halves</h3><p>The back rooms sit half a floor above the front ones, so no flight of stairs feels long.</p></div></div><div class="mv"><b>2</b><div><h3>Light from above</h3><p>The neighbors close off both sides. The skylight sends daylight down the stair instead.</p></div></div><div class="mv"><b>3</b><div><h3>One warm face</h3><p>Burnt cedar and one deep window face the lane. The sides are plain metal, because almost nobody sees them.</p></div></div></div><div class="foot"><span>15</span><span>Maple House</span></div></div></div>
+  </div>
+
+  <!-- SHEET 9: Kitchen / Section, garden to lane -->
+  <div class="leaf">
+    <div class="face front" data-title="Kitchen"><div class="im full"><img src="img/kitchen.jpg" alt="The kitchen with a long table, a dark counter and the maple behind" style="object-position:49% 50%"></div><button class="zb" data-full="img/kitchen.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Section, garden to lane"><div class="span"><img src="img/sections.jpg" alt="Two sections through the house and its stair"></div><div class="over"><h2 class="h">Sections</h2><div class="hr"></div><p>Left: garden to lane. Right: across, through the stair.</p></div><button class="zb zl" data-full="img/sections.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 10: Section, across / Street elevation -->
+  <div class="leaf">
+    <div class="face front" data-title="Section, across"><div class="span"><img src="img/sections.jpg" alt=""></div><button class="zb" data-full="img/sections.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Street elevation"><div class="span"><img src="img/elevations.jpg" alt="Street and garden elevations between gray neighbors"></div><div class="over"><h2 class="h">Street</h2><div class="hr"></div></div><button class="zb zl" data-full="img/elevations.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 11: Garden elevation / Seven levels -->
+  <div class="leaf">
+    <div class="face front" data-title="Garden elevation"><div class="span"><img src="img/elevations.jpg" alt=""></div><div class="over" style="left:22px"><h2 class="h">Garden</h2><div class="hr"></div></div><button class="zb" data-full="img/elevations.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Seven levels"><div class="span"><img src="img/exploded.jpg" alt="Exploded view with the wood frame and the metal wall pulled aside"></div><div class="over"><h2 class="h">Seven<br>levels</h2><div class="hr"></div></div><button class="zb zl" data-full="img/exploded.jpg" aria-label="Zoom">⤢</button></div>
+  </div>
+
+  <!-- SHEET 12: The right wall, slid away / Materials -->
+  <div class="leaf">
+    <div class="face front" data-title="The right wall, slid away"><div class="span"><img src="img/exploded.jpg" alt=""></div><button class="zb" data-full="img/exploded.jpg" aria-label="Zoom">⤢</button></div>
+    <div class="face back" data-title="Materials"><div class="pg"><h2>Materials</h2><div class="hr"></div><div class="mats four"><div><img src="img/mat-cedar.jpg" alt="Burnt cedar, close up"><h3>Burnt cedar</h3><p>Black boards on the lane side.</p></div><div><img src="img/mat-pine.jpg" alt="Pale wood, close up"><h3>Pale wood</h3><p>Shelves, stairs and tables, all in one tone.</p></div><div><img src="img/mat-stone.jpg" alt="Dark counter, close up"><h3>Dark counter</h3><p>One long run in the kitchen.</p></div><div><img src="img/mat-maple.jpg" alt="Maple, close up"><h3>Maple</h3><p>Three of them: one by the stair and two in the garden.</p></div></div><div class="foot"><span>23</span><span>Maple House</span></div></div></div>
+  </div>
+
+  <!-- SHEET 13: What I'd push further / Back cover -->
+  <div class="leaf">
+    <div class="face front" data-title="What I'd push further"><div class="pg"><h2>What I'd push<br>further</h2><div class="hr"></div><div class="push"><div><h3>The rules</h3><p>I made up the lot, so I haven't checked it against Tokyo's rules for height, coverage or distance to the neighbors.</p></div><div><h3>The frame</h3><p>Four wood frames keep the narrow house from swaying. The sizes are my starting point. A house like this needs a full structural calculation.</p></div><div><h3>The climb</h3><p>Seven levels is a lot of stairs. I'd test how it works for a small child or an older parent.</p></div></div><div class="low"><div class="role" style="margin:0"><span class="cap">Contact</span><span>Camilo Sepúlveda</span><span class="cap">Email</span><span>CamiloSepulvedaARC@gmail.com</span></div></div><div class="foot"><span>24</span><span>Maple House</span></div></div></div>
+    <div class="face back nogut" data-title="Back cover" style="border-radius:4px 0 0 4px"><div class="pg"><div class="low bk"><div class="hr"></div><div class="meta"><span>Maple House</span><span>2026</span></div></div></div></div>
+  </div>
+
+</div></div></div>
+
+<div class="ctrl">
+  <button id="prev" aria-label="Previous page">←</button>
+  <div class="lbl2 cap" id="lbl"><b>Cover</b>Front</div>
+  <button id="next" aria-label="Next page">→</button>
+</div>
+<div class="hint cap" id="hint">Click, swipe or use ← → to turn the pages</div>
+<div id="lb"><span class="x cap">Close ✕</span><img alt=""></div>
+
+<script src="../book.js"></script>
+</body></html>
