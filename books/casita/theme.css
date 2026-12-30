@@ -15,7 +15,7 @@ body{min-height:100vh;font-family:'Jost',Helvetica,Arial,sans-serif;font-weight:
 /* page text */
 .pg{position:absolute;inset:0;padding:52px 46px 50px 46px}
 .face.front .pg{padding-left:56px}.face.back .pg{padding-right:56px}
-h1,h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:.9}
+h1,h2{font-weight:300;letter-spacing:-.015em;line-height:1}
 h1{font-size:62px}h2{font-size:34px}
 .hr{height:1px;background:var(--ink);margin:16px 0 9px}
 .meta{display:flex;justify-content:space-between;font-size:12px}
@@ -27,7 +27,7 @@ p{font-size:13.5px;line-height:1.58}p+p{margin-top:10px}
 .blank{color:var(--rust);font-weight:500}
 .nums{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--ink)}
 .nums div{padding:12px 8px 0 0}
-.nums b{display:block;font-weight:800;font-size:38px;line-height:1;letter-spacing:-.02em}
+.nums b{display:block;font-weight:300;font-size:38px;line-height:1;letter-spacing:-.02em}
 .nums b small{font-size:12px;font-weight:400;letter-spacing:0;margin-left:4px}
 .nums span{display:block;font-size:11.5px;line-height:1.35;color:var(--mute);margin-top:6px}
 .foot{position:absolute;left:46px;right:46px;bottom:24px;font-size:10px;color:var(--mute);display:flex;justify-content:space-between}
@@ -41,7 +41,7 @@ p{font-size:13.5px;line-height:1.58}p+p{margin-top:10px}
 h3{font-size:14px;font-weight:500;line-height:1.3}
 /* three moves, under the cross section */
 .cross{position:absolute;left:0;right:0;top:24px}.cross img{width:100%;display:block}.zc{bottom:auto;top:286px}
-.moves .hr{margin-bottom:6px}.mv{display:grid;grid-template-columns:44px 1fr;padding:11px 0}.mv+.mv{border-top:1px solid var(--rule)}.mv b{font-size:30px;font-weight:800;line-height:1;color:var(--rust)}.mv p,.push p{margin-top:3px;max-width:350px}
+.moves .hr{margin-bottom:6px}.mv{display:grid;grid-template-columns:44px 1fr;padding:11px 0}.mv+.mv{border-top:1px solid var(--rule)}.mv b{font-size:30px;font-weight:300;line-height:1;color:var(--rust)}.mv p,.push p{margin-top:3px;max-width:350px}
 .mats{display:grid;grid-template-columns:1fr 1fr;gap:15px 18px;margin-top:20px}.mats img{width:100%;height:118px;object-fit:cover;display:block;margin-bottom:8px}.mats p{font-size:12px;line-height:1.45;color:var(--mute);margin-top:1px}
 .push{margin-top:34px;display:grid;gap:26px}
 .face.front .low{left:56px;right:46px}
@@ -50,7 +50,7 @@ h3{font-size:14px;font-weight:500;line-height:1.3}
 .ctrl button{background:rgba(253,253,251,.9)}.ctrl .lbl2 b,.topbar .nm{font-family:'Jost',sans-serif!important;font-weight:500}.ctrl .lbl2 b{font-size:15px}.topbar .nm{font-size:16px}
 #lb{background:rgba(253,253,251,.97)}
 /* process: three early models, then the frame */
-.steps{display:grid;gap:34px;margin-top:26px}.st{display:grid;grid-template-columns:292px 1fr;gap:16px;align-items:center}.st img{width:100%;height:auto}.st b{display:block;font-size:30px;font-weight:800;line-height:1;color:var(--rust);margin-bottom:8px}.st p{font-size:12.5px;line-height:1.5;margin-top:3px}
+.steps{display:grid;gap:34px;margin-top:26px}.st{display:grid;grid-template-columns:292px 1fr;gap:16px;align-items:center}.st img{width:100%;height:auto}.st b{display:block;font-size:30px;font-weight:300;line-height:1;color:var(--rust);margin-bottom:8px}.st p{font-size:12.5px;line-height:1.5;margin-top:3px}
 .fr1{position:absolute;left:0;top:22px;width:540px}.fr2{position:absolute;left:0;bottom:0;width:540px;height:270px;object-fit:cover}.frt{position:absolute;left:56px;top:300px;width:200px;z-index:2}.frt .hr{width:22px;height:2px;background:var(--rust);margin:12px 0 10px}.frt p{font-size:12.5px;line-height:1.5}
 /* left half of a two-page drawing: only phones need its own zoom button */
 .zl{display:none}
@@ -58,7 +58,7 @@ h3{font-size:14px;font-weight:500;line-height:1.3}
 /* three numbers, never broken over two lines */
 .nums{grid-template-columns:1.12fr 1.3fr .95fr}.nums b{white-space:nowrap;font-size:35px}
 /* six concept steps */
-.six{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:14px}.six img{width:100%;height:122px;object-fit:contain;display:block}.six h3{font-size:13.5px;margin-top:2px}.six h3 b{color:var(--rust);font-weight:800;font-size:19px;margin-right:9px;vertical-align:-1px}.six p{font-size:11.5px;line-height:1.42;color:var(--mute);margin-top:2px}
+.six{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:14px}.six img{width:100%;height:122px;object-fit:contain;display:block}.six h3{font-size:13.5px;margin-top:2px}.six h3 b{color:var(--rust);font-weight:300;font-size:19px;margin-right:9px;vertical-align:-1px}.six p{font-size:11.5px;line-height:1.42;color:var(--mute);margin-top:2px}
 .four{gap:26px 18px}.four img{height:206px}
 
 /* light titles, and the day */
